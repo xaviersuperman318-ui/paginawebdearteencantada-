@@ -508,7 +508,7 @@ imga-card{
     }
     
 }
-@media (max-width: 800px) {
+@media (max-width: 500px) {
     .logo-arte-final{
     text-align: center;
     margin: auto 0;
@@ -525,6 +525,9 @@ imga-card{
 
     h2 {
         font-size: 24px;
+    }
+    .producto-grid{
+        grid-template-columns: repeat(2,1fr);
     }
     .producto-grid{
         grid-template-columns: repeat(1,1fr);
@@ -551,3 +554,96 @@ imga-card{
     align-items: center;
    }
 }
+@media (max-width: 500px) {
+    .logo-arte-final{
+    text-align: center;
+    margin: auto 0;
+    }
+    .contenedor {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .contenedor img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+    .producto-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .producto-grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+    section{
+        padding: 40px 30px;
+    }
+    .container-person{
+        flex-wrap: wrap;        
+        width: 100%;
+       text-align: center;
+    }
+    .piel-de-pagina .grupo-1{
+    width: 100%;
+    grid-template-columns: repeat(1,1fr);
+    grid-gap: 30px;
+    padding: 35px 0px;
+    text-align: center;
+   }  
+   .logo-arte{
+    text-align: center;
+   }
+   .cts-boton2{
+    align-items: center;
+   }
+}
+@media (max-width: 768px) {
+    .logo-arte-final{
+    text-align: center;
+    margin: auto 0;
+    }
+    .contenedor {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .contenedor img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+    .producto-grid{
+        grid-template-columns: repeat 1fr;
+    }
+    .producto-grid{
+        grid-template-columns: repeat 1fr;
+    }
+    section{
+        padding: 40px 30px;
+    }
+    .container-person{
+        flex-wrap: wrap;        
+        width: 100%;
+       text-align: center;
+    }
+    .piel-de-pagina .grupo-1{
+    width: 100%;
+    grid-template-columns: repeat(1,1fr);
+    grid-gap: 30px;
+    padding: 35px 0px;
+    text-align: center;
+   }  
+   .logo-arte{
+    text-align: center;
+   }
+   .cts-boton2{
+    align-items: center;
+   }
+}
+
